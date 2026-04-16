@@ -1,4 +1,8 @@
-## Hi there 👋
+## Valentin Polikarpov 👋
+
+valpolik@gmail.com
+
+https://t.me/valpolik
 
 <!--
 **valpolik/valpolik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
